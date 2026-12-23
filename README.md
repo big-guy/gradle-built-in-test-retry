@@ -1,0 +1,1 @@
+# gradle-built-in-test-retry
