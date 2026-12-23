@@ -21,4 +21,11 @@ demonstration again without cleaning.
 
 The HTML test report is available at `build/reports/tests/test/index.html`.
 
-Disable the test retries by commenting out `maxRetries` in `build.gradle.kts`.
+You can also see this build on scans.gradle.com:
+https://scans.gradle.com/s/a2uoird6uzko6
+
+## Disabling retry
+
+By default, retry is not enabled. This project explicitly enables retries.
+
+To disable test retry, comment out `maxRetries` in `build.gradle.kts`.
