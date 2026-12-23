@@ -1,6 +1,3 @@
-import java.nio.file.Files
-import org.gradle.api.plugins.jvm.JvmTestSuite
-
 plugins {
     java
 }
@@ -25,7 +22,9 @@ tasks.test {
     val marker = layout.buildDirectory.file("retry-demo/first-attempt").get().asFile
     systemProperty("retryDemo.marker", marker.absolutePath)
     doFirst {
-        Files.deleteIfExists(marker.toPath())
+        check(marker.delete() || !marker.exists()) {
+            "Could not delete retry demo marker: $marker"
+        }
     }
 
     testLogging {
