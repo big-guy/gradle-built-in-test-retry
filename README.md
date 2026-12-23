@@ -1,6 +1,7 @@
 # Gradle built-in test retry
 
-A Java and JUnit Jupiter example using Gradle 9.10.0-milestone-3's
+A Java and JUnit Jupiter example using the Kotlin DSL, Gradle's built-in test
+suite model, and Gradle 9.10.0-milestone-3's
 [built-in test retry](https://docs.gradle.org/release-nightly/userguide/java_testing.html#sec:test_retry);
 no retry plugin is required. Java 17 or newer is required.
 
